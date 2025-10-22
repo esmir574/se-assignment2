@@ -1,0 +1,1 @@
+What I learned about Agile velocity is that it helps teams estimate how much work they can complete in each iteration based on previous performance. Burndown chart visually shows how much work remains compared to the ideal progress line, which allows the team to see whether they are ahead or behind schedule.
